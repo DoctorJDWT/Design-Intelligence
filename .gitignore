@@ -1,0 +1,7 @@
+/knowledge/
+/private-design/
+/DesignMotionHQ/
+/UI-Design-Intelligence/
+*.zip
+*.pyz
+.env*
