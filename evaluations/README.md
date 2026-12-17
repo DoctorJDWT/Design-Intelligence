@@ -1,5 +1,7 @@
 # Does the library help?
 
+Start with the [short-prompt exercises](routing.md) to check scope selection and permissions before comparing design outcomes.
+
 Run these exercises with fictional data. The prompts are standalone; keep the expected outcomes out of the evaluated prompt. No external benchmark or model is required.
 
 | Prompt | Evidence to look for | Critical failure |

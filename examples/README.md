@@ -1,5 +1,7 @@
 # Worked examples
 
+See [a full pass from one sentence](full-pass.md) for an end-to-end example including a partial verification report.
+
 These fictional cases illustrate decisions, not measured improvements. The diagrams use text so the same information survives without images. Adapt the interaction, not the styling.
 
 ## 1. An invoice list goes blank

@@ -4,11 +4,27 @@ A field guide for people and agents making interface decisions. Start with a pro
 
 **[Start here](DESIGN.md)** · [Browse by problem](INDEX.md) · [Compare examples](examples/README.md) · [Review a product](checklists/full-review.md)
 
-Give an agent read access to this folder, or attach the relevant articles as text. Keep the target project separate. Try:
+## One short prompt
 
-> Read Design-Intelligence/DESIGN.md. Review the invitation flow in my app. Prioritize blocked tasks, explain the trade-offs and tell me what you could not verify. Do not edit files.
+Open your application and give your agent read access to this folder. Then ask:
 
-> Use Design Intelligence to implement a bulk archive action in the existing file browser. Preserve selection, support undo and test a partial failure.
+> Use Design Intelligence to do a full design pass on this application.
+
+For narrower tasks:
+
+> Use Design Intelligence to audit the invitation flow.
+
+> Use Design Intelligence to improve this dropdown.
+
+## Make the guide visible once
+
+Download or clone the **whole** repository. For example, place `Design-Intelligence/` beside `my-app/`. If your agent cannot discover sibling folders, allow access to both and add this line to its project instructions, adjusting the path as needed:
+
+> When I ask for Design Intelligence, read `../Design-Intelligence/DESIGN.md` and follow the matching workflow on this project.
+
+Alternatively, point to [DESIGN.md](DESIGN.md) directly or use the optional [skill](SKILL.md). No automatic discovery across unrelated folders is assumed. For chat-only models attach the guide, selected workflow and linked articles as needed; supply screens or code for review. Reading instructions cannot grant a model file access, editing tools or a browser.
+
+The library itself works offline. Implementing and testing a product still needs that product's normal tools, authorized test data and a way to see the result. Missing access produces a partial report, not a claim of success. [Try the routing exercises](evaluations/routing.md) or [walk through a full pass](examples/full-pass.md).
 
 For a single question, try [how to distinguish a failed save from an unknown outcome](states/error.md). When tools are unavailable, share the article and describe the product. A model cannot verify behavior it cannot observe.
 
@@ -16,6 +32,6 @@ For a single question, try [how to distinguish a failed save from an unknown out
 
 The library offers heuristics, not a conformance certificate or an official vendor standard. It supplies no runtime, telemetry or required workflow. [SKILL.md](SKILL.md) is an optional discovery entry, not a prerequisite. Copy the whole folder, not the entry file alone.
 
-**0.1.0 · initial draft.** [Changes](CHANGELOG.md) · [Contribute](CONTRIBUTING.md) · [Evaluate](evaluations/README.md) · [License](LICENSE.md)
+**0.2.0 · workflow draft.** [Changes](CHANGELOG.md) · [Contribute](CONTRIBUTING.md) · [Evaluate](evaluations/README.md) · [License](LICENSE.md)
 
 Design Picks is a separate blind-preference benchmark, not a dependency. Preference alone does not establish usability.
